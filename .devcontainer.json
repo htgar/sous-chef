@@ -1,0 +1,13 @@
+{
+    "name": "Flutter DevContainer",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "runArgs": [
+        "--privileged",
+        "-v",
+        "/dev/bus/usb:/dev/bus/usb"
+    ],
+    "forwardPorts": [],
+    "remoteUser": "dev-user"
+}
